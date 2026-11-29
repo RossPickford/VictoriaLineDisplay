@@ -6,18 +6,21 @@
 				the information reported may trigger user intervention by staff regarding possible 
 				incidents on the railway, and confirmation of the situation observed should be obtained prior 
 				to any corrective action being taken.</Disclaimer>
-  <WhenCreated>22 Nov 2026 1:05:22</WhenCreated>
+  <WhenCreated>29 Nov 2026 23:04:34</WhenCreated>
   <Line>V</Line>
   <LineName>Victoria Line</LineName>
-  <S Code="VIC" Mess="" N="Victoria." CurTime="1:05:22">
+  <S Code="VIC" Mess="" N="Victoria." CurTime="23:04:34">
     <P N="Northbound - Platform 3" Num="3" TrackCode="TV6624" NextTrain="false">
-      <T TrainId="1061030" LCID="2156" SetNo="250" TripNo="26" SecondsTo="434" TimeTo="7:00" Location="At Brixton Platform 1" Destination="Walthamstow Central" InputDest="1011" DestCode="457" Order="0" ArrivalTime="" DepartTime="1:03:57" DepartInterval="434" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6824" LN="V" LeadingCarNo="11067" />
-      <T TrainId="1061050" LCID="2160" SetNo="256" TripNo="8" SecondsTo="484" TimeTo="8:00" Location="At Brixton Platform 2" Destination="Walthamstow Central" InputDest="11" DestCode="457" Order="0" ArrivalTime="" DepartTime="1:05:14" DepartInterval="484" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6825" LN="V" LeadingCarNo="11033" />
+      <T TrainId="1051850" LCID="2614" SetNo="217" TripNo="31" SecondsTo="211" TimeTo="4:00" Location="At Vauxhall" Destination="Seven Sisters" InputDest="1021" DestCode="341" Order="0" ArrivalTime="" DepartTime="23:04:32" DepartInterval="211" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6724" LN="V" LeadingCarNo="11062" />
+      <T TrainId="1052320" LCID="2586" SetNo="242" TripNo="15" SecondsTo="256" TimeTo="4:30" Location="Between Stockwell and Vauxhall" Destination="Walthamstow Central" InputDest="1011" DestCode="457" Order="0" ArrivalTime="" DepartTime="23:04:33" DepartInterval="256" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6762" LN="V" LeadingCarNo="11004" />
     </P>
     <P N="Southbound - Platform 4" Num="4" TrackCode="TV6625" NextTrain="false">
-      <T TrainId="1061020" LCID="2151" SetNo="252" TripNo="23" SecondsTo="19" TimeTo="0:30" Location="Between Green Park and Victoria" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="1:05:19" DepartInterval="19" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6613" LN="V" LeadingCarNo="11039" />
-      <T TrainId="1061220" LCID="2192" SetNo="254" TripNo="9" SecondsTo="621" TimeTo="10:00" Location="At Kings Cross St. Pancras" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="1:05:20" DepartInterval="621" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6375" LN="V" LeadingCarNo="11012" />
-      <T TrainId="1060640" LCID="5564" SetNo="251" TripNo="25" SecondsTo="1113" TimeTo="19:00" Location="At Seven Sisters Platform 5" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="1:05:18" DepartInterval="1113" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6223" LN="V" LeadingCarNo="11046" />
+      <T TrainId="1051970" LCID="6797" SetNo="241" TripNo="18" SecondsTo="174" TimeTo="3:00" Location="At Green Park" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:04:33" DepartInterval="174" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6575" LN="V" LeadingCarNo="11063" />
+      <T TrainId="1052300" LCID="2579" SetNo="211" TripNo="30" SecondsTo="827" TimeTo="14:00" Location="Between Finsbury Park and Highbury &amp; Islington" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:04:32" DepartInterval="827" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6283" LN="V" LeadingCarNo="11057" />
+      <T TrainId="1052390" LCID="2591" SetNo="233" TripNo="28" SecondsTo="949" TimeTo="16:00" Location="Between Seven Sisters and Finsbury Park" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:04:33" DepartInterval="949" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6257" LN="V" LeadingCarNo="11065" />
+      <T TrainId="1052400" LCID="2617" SetNo="231" TripNo="28" SecondsTo="1207" TimeTo="20:00" Location="At Tottenham Hale" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:04:31" DepartInterval="1207" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6125" LN="V" LeadingCarNo="11011" />
+      <T TrainId="1052170" LCID="2605" SetNo="212" TripNo="30" SecondsTo="1342" TimeTo="22:00" Location="Between Walthamstow Central and Blackhorse Road" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:04:32" DepartInterval="1342" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6071A" LN="V" LeadingCarNo="11027" />
+      <T TrainId="1052380" LCID="2590" SetNo="232" TripNo="28" SecondsTo="1405" TimeTo="23:00" Location="At Walthamstow Central" Destination="Brixton" InputDest="80" DestCode="88" Order="0" ArrivalTime="" DepartTime="23:03:24" DepartInterval="1405" Departed="0" Direction="0" IsStalled="0" TrackCode="TV6024" LN="V" LeadingCarNo="11042" />
     </P>
   </S>
 </ROOT>
